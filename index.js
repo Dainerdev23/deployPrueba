@@ -12,7 +12,7 @@ app.get('/healt', (req,res)=>{
     res.send({ message:' servidor corriendo correctamente'})
 })
 
-app.get("/nose", ()=>{
+app.get('/nose', ()=>{
     res.status(200).json({
         message:'solo se que nada se pero si se quien sabe'
     })
